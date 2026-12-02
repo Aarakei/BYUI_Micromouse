@@ -89,10 +89,6 @@ void Error_Handler(void);
 #define IR4Toggle_GPIO_Port GPIOC
 #define Motor1In2_Pin GPIO_PIN_15
 #define Motor1In2_GPIO_Port GPIOA
-#define Q9_Pin GPIO_PIN_3
-#define Q9_GPIO_Port GPIOD
-#define D6_Pin GPIO_PIN_4
-#define D6_GPIO_Port GPIOD
 
 /* USER CODE BEGIN Private defines */
 

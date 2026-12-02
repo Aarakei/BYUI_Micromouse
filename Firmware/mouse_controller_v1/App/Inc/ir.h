@@ -8,6 +8,7 @@
 #ifndef INC_IR_H_
 #define INC_IR_H_
 
+void irTimerCallback(void);
 void IrBlinkTask(void *argument);
 
 #endif /* INC_IR_H_ */
